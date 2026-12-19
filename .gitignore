@@ -1,0 +1,12 @@
+# wyattp73 local ignores (174d0b)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+coverage.xml
+.coverage
+*.log
